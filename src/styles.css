@@ -61,3 +61,42 @@
 .evidence-caption small{color:#929a8e}
 @media(max-width:900px){.summary-actions .button{font-size:8px}.summary-score{min-width:130px}.result-predictions{grid-template-columns:1fr;gap:9px}}
 @media(max-width:680px){.profile-actions{justify-content:flex-start;flex-wrap:wrap}.chat-toolbar{gap:5px}.chat-context-controls{width:100%;padding-left:37px}.plant-context-select{min-width:0;flex:1;max-width:none}.plant-context-select select{max-width:none}.language-select{flex:0 0 auto}.result-summary{grid-template-columns:1fr;gap:14px;padding:17px}.summary-identity h2{font-size:30px}.summary-score{align-items:flex-start;min-width:0}.summary-actions{justify-content:flex-start}.result-evidence{padding:12px}.evidence-main-image{min-height:150px}.evidence-main-image img{max-height:340px}.evidence-view-controls{left:8px;right:auto;top:8px}.evidence-view-controls button{padding:6px 8px}.evidence-caption{flex-direction:column;gap:4px}}
+
+/* Identification result pages only */
+.identification-result-layout{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(310px,.9fr);gap:20px;align-items:start}
+.result-evidence-column,.result-context-column{min-width:0}
+.identification-result-layout .result-evidence{margin-top:0;padding:16px}
+.identification-result-layout .evidence-viewer{max-width:none;height:clamp(300px,35vw,450px);display:grid;place-items:center}
+.identification-result-layout .evidence-main-image{width:100%;height:100%;max-height:none;min-height:0;display:grid;place-items:center}
+.identification-result-layout .evidence-main-image img{width:100%;height:100%;max-height:none;object-fit:contain}
+.identification-result-layout .evidence-thumbnails{flex-wrap:wrap;max-height:176px;overflow:auto}
+.result-context-column{display:flex;flex-direction:column;gap:14px}
+.identification-result-layout .result-summary{grid-template-columns:minmax(0,1fr);gap:17px;padding:18px;background:#fff;color:var(--ink);border:1px solid var(--line)}
+.identification-result-layout .result-summary.unknown{background:#fff;border-color:var(--line)}
+.identification-result-layout .summary-identity>.status-tag{color:#60745d;background:#edf1e9}
+.identification-result-layout .summary-identity h2{font-size:29px;color:#304637}
+.identification-result-layout .summary-scientific,.identification-result-layout .summary-secondary{color:#768276}
+.identification-result-layout .summary-aliases span{background:#edf1e9;color:#60745d}
+.identification-result-layout .summary-meta{color:#758173;line-height:1.6}
+.identification-result-layout .summary-meta span+span{border-color:#dce2d8}
+.identification-result-layout .summary-score{min-width:0;align-items:flex-start;border-top:1px solid var(--line);padding-top:13px}
+.identification-result-layout .summary-score>span{color:#758173}
+.identification-result-layout .summary-score>b{color:#345441}
+.identification-result-layout .summary-actions{justify-content:flex-start}
+.identification-result-layout .summary-actions .button:not(.secondary){background:var(--forest);color:#fff;border-color:var(--forest)}
+.identification-result-layout .result-predictions{grid-template-columns:1fr;gap:10px;padding:14px}
+.identification-result-layout .warnings-panel{margin:0}
+.botanical-guidance{padding:18px;background:#fff;border:1px solid var(--line)}
+.guidance-heading{display:flex;gap:10px;align-items:flex-start;padding-bottom:14px;border-bottom:1px solid var(--line)}
+.guidance-heading>span{flex:0 0 30px;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;background:#e8eee3;color:#58744f}
+.guidance-heading .section-kicker{font-size:8px}
+.guidance-heading h2{font:20px/1.2 var(--serif);color:#304637;margin:4px 0 0}
+.guidance-section{padding:12px 0;border-bottom:1px solid #edf0e9}
+.guidance-section h3{font-size:10px;font-weight:700;color:#3d5541;margin:0 0 5px}
+.guidance-section p{font-size:10px;line-height:1.65;color:#748074;margin:0}
+.guidance-caution{display:flex;align-items:flex-start;gap:8px;margin:12px 0 0;padding:10px;background:#f3f5ee;color:#62735d;font-size:9px;line-height:1.6}
+.guidance-caution svg{flex:0 0 auto;margin-top:1px}
+.identification-result-layout+.result-footnote{margin:14px 0 0}
+@media(max-width:900px){.identification-result-layout{grid-template-columns:minmax(0,1.2fr) minmax(270px,.9fr);gap:14px}.identification-result-layout .evidence-viewer{height:clamp(270px,37vw,400px)}}
+@media(max-width:760px){.identification-result-layout{grid-template-columns:minmax(0,1fr)}.identification-result-layout .evidence-viewer{height:clamp(250px,70vw,390px)}.result-context-column{gap:12px}}
+@media(max-width:680px){.identification-result-layout .result-evidence{padding:12px}.identification-result-layout .evidence-view-controls{left:8px;right:8px;top:8px;flex-wrap:wrap}.identification-result-layout .evidence-view-controls button{padding:7px 8px}.identification-result-layout .evidence-thumbnails{max-height:155px}.identification-result-layout .result-summary{padding:16px}.botanical-guidance{padding:15px}}
